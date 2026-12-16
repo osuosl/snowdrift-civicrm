@@ -984,25 +984,25 @@
         },
         {
             "name": "civicrm/civicrm-packages",
-            "version": "6.20.0",
+            "version": "6.21.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/civicrm/civicrm-packages.git",
-                "reference": "bf78d41375c7b9d68bf597880ae0dc0df6aaa554"
+                "reference": "aa32b288330ae766384f9f8a208ef016fc14b6e6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/civicrm/civicrm-packages/zipball/bf78d41375c7b9d68bf597880ae0dc0df6aaa554",
-                "reference": "bf78d41375c7b9d68bf597880ae0dc0df6aaa554",
+                "url": "https://api.github.com/repos/civicrm/civicrm-packages/zipball/aa32b288330ae766384f9f8a208ef016fc14b6e6",
+                "reference": "aa32b288330ae766384f9f8a208ef016fc14b6e6",
                 "shasum": ""
             },
             "type": "library",
             "notification-url": "https://packagist.org/downloads/",
             "description": "Legacy third party dependencies for CiviCRM",
             "support": {
-                "source": "https://github.com/civicrm/civicrm-packages/tree/6.20.0"
+                "source": "https://github.com/civicrm/civicrm-packages/tree/6.21.2"
             },
-            "time": "2026-10-08T18:55:48+00:00"
+            "time": "2026-10-08T19:57:09+00:00"
         },
         {
             "name": "civicrm/cli-tools",
