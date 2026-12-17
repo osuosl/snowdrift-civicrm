@@ -10993,16 +10993,16 @@
         },
         {
             "name": "symfony/validator",
-            "version": "v6.4.42",
+            "version": "v6.4.53",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/validator.git",
-                "reference": "3044bdf8079efafdc8164094d32c53d10b8d6c19"
+                "reference": "7754448abace7fc8e4f97f722efb9c38e6988c79"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/validator/zipball/3044bdf8079efafdc8164094d32c53d10b8d6c19",
-                "reference": "3044bdf8079efafdc8164094d32c53d10b8d6c19",
+                "url": "https://api.github.com/repos/symfony/validator/zipball/7754448abace7fc8e4f97f722efb9c38e6988c79",
+                "reference": "7754448abace7fc8e4f97f722efb9c38e6988c79",
                 "shasum": ""
             },
             "require": {
@@ -11070,7 +11070,7 @@
             "description": "Provides tools to validate values",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/validator/tree/v6.4.42"
+                "source": "https://github.com/symfony/validator/tree/v6.4.53"
             },
             "funding": [
                 {
@@ -11090,7 +11090,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-06-26T05:21:23+00:00"
+            "time": "2026-12-09T22:28:20+00:00"
         },
         {
             "name": "symfony/var-dumper",
