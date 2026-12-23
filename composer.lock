@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ef9795635536eec584acb9014497b596",
+    "content-hash": "47a5f0730c281317ca62c163874c96cb",
     "packages": [
         {
             "name": "adrienrn/php-mimetyper",
@@ -2913,16 +2913,16 @@
         },
         {
             "name": "drupal/core-composer-scaffold",
-            "version": "10.6.24",
+            "version": "12.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/drupal/core-composer-scaffold.git",
-                "reference": "db17b59620ce1c142a34dc017d9e696ce4771e55"
+                "reference": "6d1789079712c5f772035b5890a5cc740abbbcc8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/drupal/core-composer-scaffold/zipball/db17b59620ce1c142a34dc017d9e696ce4771e55",
-                "reference": "db17b59620ce1c142a34dc017d9e696ce4771e55",
+                "url": "https://api.github.com/repos/drupal/core-composer-scaffold/zipball/6d1789079712c5f772035b5890a5cc740abbbcc8",
+                "reference": "6d1789079712c5f772035b5890a5cc740abbbcc8",
                 "shasum": ""
             },
             "require": {
@@ -2939,7 +2939,7 @@
             "extra": {
                 "class": "Drupal\\Composer\\Plugin\\Scaffold\\Plugin",
                 "branch-alias": {
-                    "dev-master": "1.0.x-dev"
+                    "dev-main": "12.x-dev"
                 }
             },
             "autoload": {
@@ -2957,22 +2957,22 @@
                 "drupal"
             ],
             "support": {
-                "source": "https://github.com/drupal/core-composer-scaffold/tree/10.6.24"
+                "source": "https://github.com/drupal/core-composer-scaffold/tree/12.0.1"
             },
-            "time": "2024-08-22T14:31:30+00:00"
+            "time": "2026-12-06T09:56:06+00:00"
         },
         {
             "name": "drupal/core-project-message",
-            "version": "10.6.24",
+            "version": "12.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/drupal/core-project-message.git",
-                "reference": "d1da83722735cb0f7ccabf9fef7b5607b442c3a8"
+                "reference": "b2544a27fbaa7ba47cbdb8cca27cbcba5cc8e87f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/drupal/core-project-message/zipball/d1da83722735cb0f7ccabf9fef7b5607b442c3a8",
-                "reference": "d1da83722735cb0f7ccabf9fef7b5607b442c3a8",
+                "url": "https://api.github.com/repos/drupal/core-project-message/zipball/b2544a27fbaa7ba47cbdb8cca27cbcba5cc8e87f",
+                "reference": "b2544a27fbaa7ba47cbdb8cca27cbcba5cc8e87f",
                 "shasum": ""
             },
             "require": {
@@ -2981,7 +2981,10 @@
             },
             "type": "composer-plugin",
             "extra": {
-                "class": "Drupal\\Composer\\Plugin\\ProjectMessage\\MessagePlugin"
+                "class": "Drupal\\Composer\\Plugin\\ProjectMessage\\MessagePlugin",
+                "branch-alias": {
+                    "dev-main": "12.x-dev"
+                }
             },
             "autoload": {
                 "psr-4": {
@@ -2998,9 +3001,9 @@
                 "drupal"
             ],
             "support": {
-                "source": "https://github.com/drupal/core-project-message/tree/11.1.10"
+                "source": "https://github.com/drupal/core-project-message/tree/12.0.1"
             },
-            "time": "2023-07-24T07:55:25+00:00"
+            "time": "2026-11-04T13:07:14+00:00"
         },
         {
             "name": "drupal/core-recommended",
@@ -11979,5 +11982,5 @@
     "platform-overrides": {
         "php": "8.4.26"
     },
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }
