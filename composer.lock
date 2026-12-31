@@ -984,7 +984,7 @@
         },
         {
             "name": "civicrm/civicrm-packages",
-            "version": "6.20.0",
+            "version": "6.20.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/civicrm/civicrm-packages.git",
@@ -1000,7 +1000,7 @@
             "notification-url": "https://packagist.org/downloads/",
             "description": "Legacy third party dependencies for CiviCRM",
             "support": {
-                "source": "https://github.com/civicrm/civicrm-packages/tree/6.20.0"
+                "source": "https://github.com/civicrm/civicrm-packages/tree/6.20.4"
             },
             "time": "2026-10-08T18:55:48+00:00"
         },
@@ -11979,5 +11979,5 @@
     "platform-overrides": {
         "php": "8.4.26"
     },
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }
