@@ -23,6 +23,13 @@ updates:
       composer-dependencies-major:
         update-types:
           - major
+    ignore:
+      # Drupal major upgrades are done by hand, with core and its plugins
+      # moving together.
+      - dependency-name: "drupal/core"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "drupal/core-*"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
